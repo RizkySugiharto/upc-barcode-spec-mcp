@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RizkySugiharto/upc-barcode-spec-mcp",
+  "title": "UPC & EAN Barcode-to-Product Spec MCP",
+  "description": "Convert UPC/EAN/GTIN barcodes into structured product specs and eBay/Amazon listing drafts over MCP + x402.",
+  "repository": {
+    "url": "https://github.com/RizkySugiharto/upc-barcode-spec-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://upc-barcode-spec-mcp.vercel.app/mcp"
+    }
+  ]
+}
