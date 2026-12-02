@@ -1,5 +1,7 @@
 # UPC & EAN Barcode-to-Product Spec MCP
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/rizkysugiharto-upc-barcode-spec-mcp-dm2c76?v=626fcf7d2772951551114c07671145de)](https://m8ven.ai/mcp/rizkysugiharto-upc-barcode-spec-mcp-dm2c76?s=readme)
+
 Serverless **Model Context Protocol (MCP)** server for autonomous reseller, inventory, and e-commerce cataloging AI agents. Converts UPC-A (12), EAN-13 (13), EAN-8 (8), and GTIN-14 (14) barcodes into normalized product specifications and deterministic eBay/Amazon listing drafts.
 
 - **MCP Endpoint:** `https://upc-barcode-spec-mcp.vercel.app/mcp` (Streamable HTTP)
